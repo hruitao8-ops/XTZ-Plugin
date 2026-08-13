@@ -1,0 +1,12 @@
+name: XTZ
+main: me.freetask.Main
+version: '1.0.0'
+authors: [ XTZ-Open ]
+description: 免费开源循环任务插件（日/周/月任务），无授权、无云端、无收费，基于 MIT 协议开源
+api-version: 1.13
+softdepend: [ Vault, PlayerPoints, MythicMobs, DragonCore ]
+commands:
+  tztask:
+    description: XTZ 主命令（打开面板 / 提交物品 / 领取奖励 / 管理任务），可简写为 /tz
+    usage: /tztask [o|l|p|open|list|progress|claim|submit|reload|r|reset|rs|give|g|remove|rm|help|h]
+    aliases: [ task, tz ]

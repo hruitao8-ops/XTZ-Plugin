@@ -1,0 +1,60 @@
+# XTZ 任务界面布局 gui/task.yml
+# 功能：定义任务面板外观——标题、按钮槽位(button)、格子布局(layout)、各材质与 lore 模板。修改后执行 /tz reload 生效。
+title: "§0每日任务"
+button:
+  cycle: S
+  pageUp: 36
+  pageDown: 44
+  # 重置任务按钮所在槽位(库存 0~53)。这里放第 6 行第 1 格(槽位 45)，与任务列表互不冲突
+  reset: 45
+layout:
+  - "#########"
+  - "#+++++++#"
+  - "#+++++++#"
+  - "#+++++++#"
+  - "####S####"
+materials:
+  task:
+    material: BOOK
+    name: "§f{task_name}"
+    lore:
+      - ""
+      - "§8- §3任务目标"
+      - "{task_target}"
+      - ""
+      - "§8- §3任务奖励"
+      - "{task_reward}"
+      - ""
+      - "§b▪ §7状态: {task_status}"
+      - ""
+      - "{task_info}"
+  "pageUp":
+    material: ARROW
+    name: "§f上一页"
+    lore:
+      - "§a点击打开上一页"
+  "pageDown":
+    material: ARROW
+    name: "§f下一页"
+    lore:
+      - "§a点击打开下一页"
+  # 重置任务按钮(点击清空当前周期全部任务进度与已完成状态)
+  "reset":
+    material: BARRIER
+    name: "§c重置任务"
+    lore:
+      - "§7点击重置当前周期的"
+      - "§7全部任务(清空进度与已完成)"
+  "#":
+    material: BLACK_STAINED_GLASS_PANE
+    name: " "
+    lore:
+      - "§f "
+  "S":
+    material: NETHER_STAR
+    name: "§f任务周期"
+    lore:
+      - ""
+      - "§b▪ §7当前: §e每日任务"
+      - ""
+      - "§8➥ §f点击刷新 §3任务列表"

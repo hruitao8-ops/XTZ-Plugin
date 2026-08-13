@@ -1,0 +1,28 @@
+id: item-submit-demo-0001       # 唯一ID(同周期不重复)
+name: 捐赠物资                   # 显示名
+cycleType: DAY
+taskType: ITEM_SUBMIT           # 任务类型
+icon: DIAMOND                   # GUI图标
+
+taskReward:
+  itemStacks: []
+  commands:
+    - "op:give %player_name% emerald 5"   # op: 开头=OP执行
+  money: 0.0
+  playerpoints: 0
+  exp: 100.0
+  auto: false
+
+config:                         # 提交物品= 物品:数量(每行一个)
+  configuration: |
+    DIAMOND: 10
+    IRON_INGOT: 16
+
+weight: 100
+permission: ""
+enable: true
+
+description: |
+  向前线捐赠 10 颗钻石与 16 块铁锭，支援营地建设。
+  提交后除获得经验外，还将额外获赠 5 颗绿宝石作为谢礼。
+createTime: 1700000000000

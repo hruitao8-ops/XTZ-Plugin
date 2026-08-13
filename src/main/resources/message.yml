@@ -1,0 +1,28 @@
+# XTZ 消息文本 message.yml
+# 功能：插件所有提示语与命令回显文本，{0}{1} 为占位符。修改后执行 /tz reload 生效。
+prefix: '§8[§cXTZ§8] '
+# 任务界面(GUI/龙核)内提示的前缀，如翻页、领取、提交等场景
+gui_prefix: '§8[§c每日任务§8] '
+reload: §7配置与任务重载成功
+player_false: §7请输入玩家ID
+online_false: §7玩家 §e{0} §7不在线
+exists_false: §7文件 §e{0} §7不存在
+param_false: §7参数不完整
+task_reset_true: §7玩家 §e{0} §7的 §e{1} §7已重置
+# 玩家自助重置自己的每日任务(/tztask reset 或 GUI 重置按钮)
+task_reset_self: §7已重置当前周期的全部任务
+# 管理员重置某玩家全部周期任务(/tztask reset <玩家>)
+task_reset_all: §7已重置玩家 §e{0} §7的全部任务
+task_reward_true: §7任务 §e{0} §7奖励领取成功
+task_auto_claim: §a任务 §e{0} §a已自动完成，奖励已发放
+task_item-submit_false: §7物品 §e{0} §7数量不足
+task_not_found: §7未找到任务 §e{0}
+task_claim_false: §7任务 §e{0} §7尚未完成或不在可领取状态
+task_give_true: §7已为 §e{0} §7分配任务 §e{1}
+task_give_false: §7分配失败：未找到任务 §e{0}
+item_submit_success: §7已提交物品，§e{0} §7个任务进度已更新
+item_submit_none: §7背包中没有可提交的任务物品，或对应任务已完成
+admin_only: §7该命令需要管理员权限 (freetask.admin)
+# 进度变动提示（kill/break/submit 后，在屏幕中央显示一行）
+# 占位符: {name}=任务名, {progress}=进度(单目标为 1/20；多目标为 钻石 5/10 铁锭 3/16)
+progress_notify: '§a[任务] §f{name} §7{progress}'

@@ -1,0 +1,33 @@
+# XTZ 文本模板 template.yml
+# 功能：定义任务目标/奖励/进度/状态等所有展示文本与占位符格式。修改后执行 /tz reload 生效。
+target:
+  kill-entity-type: §f击杀 §e{0} §f({progress}§f)
+  kill-entity-name: §f击杀 {0} §f({progress}§f)
+  kill-mythicmobs: §f击杀 §e{0} §f({progress}§f)
+  block-break: §f挖掘 §e{0} §f({progress}§f)
+  attack-damage:
+    subject: §f累计对 §e{0} §f造成伤害
+    content: '  §f({progress}§f)'
+  placeholder:
+    subject: §r{condition_name}
+    content: '  §f({progress}§f)'
+  online-time: §r{0} §f({progress}§f)
+  item-submit: §r{0} §f× §r{1} §f({progress}§f)
+  none: §f未配置
+reward:
+  item: §r{0} §r× {1}
+  playerpoints: §f点券 × {0}
+  money: §f金币 × {0}
+progress:
+  template: §r{0}{1}/{2}
+  complete: §a
+  incomplete: §c
+task-status:
+  complete: §c已完成
+  incomplete: §e进行中
+  reward: §a可领取
+title:
+  title: §e已完成
+  sub-title: §a任务 §r{0} §a已完成
+task:
+  info: §8➥ §f左键 §3任务详情

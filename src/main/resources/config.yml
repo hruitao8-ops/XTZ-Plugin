@@ -1,0 +1,86 @@
+# XTZ 主配置文件 config.yml
+# 功能：插件核心设置——数据库、任务随机分配、进度提示、自动领取、计分板、龙核界面开关。修改后执行 /tz reload 生效。
+# 插件变量（可在 scoreboard.lines 中使用）
+# 今日在线 %onlinereward_day%  分钟
+# 总在线   %onlinereward_all%   分钟
+
+# ===== 自动更新器（云端更新）=====
+# 功能：插件启动后定时检查发布点的新版本，发现更新则下载到 update/ 目录，重启服务器由启动脚本自动替换生效。
+# check-url 留空则不上传/检查；请改为发布脚本输出的“latest.json”地址(已含国内镜像前缀)，
+# 形如：https://ghproxy.net/https://raw.githubusercontent.com/你的用户名/XTZ-Plugin/main/latest.json
+updater:
+  enabled: true
+  check-url: ""
+  check-interval-minutes: 60
+  auto-download: true
+  notify-ops-on-join: true
+  # debug: true   # 开启后更新检查失败会在控制台打印错误（排查用）
+
+database:
+  enable: false
+  mysql:
+    host: localhost
+    port: 3306
+    user: root
+    password: root
+    database: minecraft
+# 任务分配机制
+random-task:
+  # 分配优先级
+  # 无 normal,权限优先 permission
+  priority: "permission"
+  # 分配数量
+  amount:
+    # 每日任务
+    day: 10
+    # 每周任务
+    week: 0
+    # 每月任务
+    month: 0
+# 备份
+backup:
+  # 备份间隔,支持单位: d,h,m,s
+  period: 30m
+  # 保留备份文件数量
+  reserve: 100
+# 功能开关
+settings:
+  # 击杀/挖掘/物品提交等进度变动时，在屏幕中央(action bar)显示一行进度提示
+  progress-notify: true
+  # 任务进度打满后自动领取奖励（无需手动 /claim）；如不需要可改为 false
+  auto-claim-reward: true
+  # 每日任务翻篇：插件每 60 秒检测本地日期，跨天(0点)时自动为在线玩家重新分配每日任务。
+  # 无需任何配置即可生效；旧日期进度会被自动清理。
+  # 权限组奖励：在任务 JSON 中用 permissionRewards 字段为指定权限节点(如 tz.vip)设置更高奖励，
+  # 玩家拥有该权限时领取对应奖励，否则领取 taskReward 基础奖励（详见 data/task 示例）。
+
+# 侧边栏计分板（右侧展示金币/点券/在线时长等）
+# enabled: 是否开启；title: 标题；lines: 每行文本，支持占位符
+#   占位符：{player} 玩家名  {money} 金币  {points} 点券
+#          {onlinereward_day} 今日在线(分)  {onlinereward_all} 总在线(分)
+#          {date} 日期(MM-dd)  {time} 时间(HH:mm)
+#   也支持 PAPI 风格：%onlinereward_day%  %onlinereward_all%
+# 提示：每行实际显示受 1.12.2 长度限制（约 16 字符），中文请尽量简短
+scoreboard:
+  enabled: false
+  title: '§bXTZ §f| §e我的信息'
+  lines:
+    - '§6==== XTZ ===='
+    - ' §f玩家 §7» §e{player}'
+    - ' §f金币 §7» §a{money}'
+    - ' §f点券 §7» §d{points}'
+    - ' §f时间 §7{time}'
+    - ' §f今日在线 §7» §e%onlinereward_day% 分钟'
+    - ' §f总在线 §7» §e%onlinereward_all% 分钟'
+    - '§6================'
+
+# 龙核(DragonCore)界面
+dragoncore:
+  # 龙核界面总开关。true=装了龙核就启用龙核 UI；false=强制使用原生箱子 GUI。
+  # 注意：龙核界面需要【客户端也装了龙核 mod】才能看到，否则开了也是白屏/无反应。
+  # 客户端还没装 mod 时，先把这里设为 false 用原生界面，装好 mod 再改回 true。
+  enabled: false
+  # 任务界面背景贴图路径（相对于龙核客户端资源目录 DragonCore/icon/）。
+  # 例：把背景图放到客户端 DragonCore/icon/xtz/bg.png，则填 "xtz/bg"。
+  # 留空则不显示背景（界面透明，仅显示文字与按钮）。
+  background: ""

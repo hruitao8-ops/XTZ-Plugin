@@ -1,0 +1,26 @@
+id: kill-zombie-demo-0002       # 唯一ID(同周期不重复)
+name: 消灭僵尸                   # 显示名
+cycleType: DAY
+taskType: KILL_ENTITY           # 任务类型
+icon: ROTTEN_FLESH              # GUI图标
+
+taskReward:
+  itemStacks: []
+  commands: []
+  money: 200.0
+  playerpoints: 0
+  exp: 0.0
+  auto: false
+
+config:                         # 击杀实体= 实体:数量(每行一个)
+  configuration: |
+    ZOMBIE: 20
+
+weight: 100
+permission: ""
+enable: true
+
+description: |
+  夜幕降临，僵尸从墓园涌出骚扰村庄。
+  清理 20 只僵尸、守护村民安宁，即可领取金币奖励。
+createTime: 1700000000000

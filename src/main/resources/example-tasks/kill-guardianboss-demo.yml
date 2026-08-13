@@ -1,0 +1,35 @@
+id: kill-guardianboss-demo-0003  # 唯一ID(同周期不重复)
+name: 击败守护巨兽(GuardianBoss)  # 显示名
+cycleType: DAY
+taskType: KILL_MYTHICMOBS        # 任务类型(需 MythicMobs)
+icon: DIAMOND                    # GUI图标
+
+taskReward:
+  itemStacks: []
+  commands: []
+  money: 0.0
+  playerpoints: 50
+  exp: 0.0
+  auto: false
+
+permissionRewards:              # 按权限额外加奖(可选，整段可删)
+  tz.vip:
+    itemStacks: []
+    commands: []
+    money: 0.0
+    playerpoints: 100
+    exp: 0.0
+    auto: false
+
+config:                         # 击杀MM= 怪物:数量(每行一个)
+  configuration: |
+    GuardianBoss: 10
+
+weight: 100
+permission: ""
+enable: true
+
+description: |
+  守护巨兽(GuardianBoss)盘踞在远古遗迹深处的晶岩造物，
+  守护着失落的文明宝藏。击败即获玩家点，VIP 享双倍加成。
+createTime: 1700000000000

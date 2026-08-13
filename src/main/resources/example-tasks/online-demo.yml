@@ -1,0 +1,24 @@
+id: online-demo-0003            # 唯一ID(同周期不重复)
+name: 在线时长                   # 显示名
+cycleType: DAY                  # DAY/WEEK/MONTH
+taskType: ONLINE_TIME           # 任务类型
+icon: CLOCK                     # GUI图标(原版物品ID)
+
+taskReward:
+  itemStacks: []                # 物品奖励，无则 []
+  commands: []                  # 命令，支持 %player_name%，op: 开头=OP执行
+  money: 0.0                    # 金币(需 Vault)
+  playerpoints: 50              # 玩家点
+  exp: 0.0                      # 经验
+  auto: false                   # true=完成自动发
+
+config:                         # 在线时长=目标分钟数
+  configuration: "30"
+
+weight: 100                     # 抽取权重(越大越易选中)
+permission: ""                  # 所需权限，留空=所有人
+enable: true                    # true=启用
+description: |
+  挂机也要有仪式感。累计在线满 30 分钟，
+  即可领取玩家点积分奖励。
+createTime: 1700000000000
