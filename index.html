@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="XTZ 循环任务插件中文操作手册">
+  <title>XTZ 插件 Wiki</title>
+  <link rel="stylesheet" href="wiki.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/home">XTZ <span>Wiki</span></a>
+    <button class="menu-button" type="button" aria-label="打开目录">目录</button>
+    <a class="release-link" href="https://github.com/hruitao8-ops/XTZ-Plugin/releases" target="_blank" rel="noopener">版本发布</a>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="文档目录">
+      <p class="sidebar-title">操作手册</p>
+      <nav>
+        <a href="#/home" data-page="docs/README.md">首页</a>
+        <a href="#/install" data-page="docs/安装部署.md">安装部署</a>
+        <a href="#/commands" data-page="docs/命令大全.md">命令大全</a>
+        <a href="#/config" data-page="docs/配置文件详解.md">配置文件详解</a>
+        <a href="#/tasks" data-page="docs/任务编写指南.md">任务编写指南</a>
+        <a href="#/update" data-page="docs/自动更新.md">自动更新</a>
+        <a href="#/faq" data-page="docs/常见问题FAQ.md">常见问题 FAQ</a>
+      </nav>
+      <div class="sidebar-note">
+        <strong>快速命令</strong>
+        <code>/tz</code> 打开面板<br>
+        <code>/tz r</code> 重载配置<br>
+        <code>/tz h</code> 查看帮助
+      </div>
+    </aside>
+
+    <main id="content" class="content" tabindex="-1">
+      <div class="loading">正在加载文档…</div>
+    </main>
+  </div>
+
+  <footer>XTZ 循环任务插件 · Minecraft 1.12.2 · Java 8</footer>
+  <script src="https://cdn.staticfile.net/marked/12.0.2/marked.min.js"></script>
+  <script src="wiki.js"></script>
+</body>
+</html>

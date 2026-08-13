@@ -1,0 +1,57 @@
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --accent: #0f766e;
+  --accent-soft: #e6f4f1;
+  --code: #f3f4f6;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .05);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; }
+.topbar { position: sticky; top: 0; z-index: 5; height: 58px; display: flex; align-items: center; gap: 16px; padding: 0 max(20px, calc((100vw - 1320px) / 2)); background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
+.brand { color: var(--text); font-size: 20px; font-weight: 800; text-decoration: none; letter-spacing: .2px; }
+.brand span { color: var(--accent); }
+.release-link { margin-left: auto; color: var(--accent); text-decoration: none; font-weight: 650; }
+.menu-button { display: none; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); }
+.layout { max-width: 1320px; min-height: calc(100vh - 100px); margin: 0 auto; display: grid; grid-template-columns: 245px minmax(0, 860px); gap: 38px; padding: 32px 24px 60px; }
+.sidebar { position: sticky; top: 90px; align-self: start; }
+.sidebar-title { margin: 0 0 10px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.sidebar nav { display: grid; gap: 3px; }
+.sidebar nav a { padding: 8px 11px; border-radius: 7px; color: #4b5563; text-decoration: none; }
+.sidebar nav a:hover, .sidebar nav a.active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.sidebar-note { margin-top: 28px; padding: 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--muted); font-size: 13px; box-shadow: var(--shadow); }
+.sidebar-note strong { display: block; margin-bottom: 5px; color: var(--text); }
+.content { min-width: 0; padding: 34px 48px 52px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow); }
+.loading { color: var(--muted); text-align: center; padding: 80px 0; }
+.content h1, .content h2, .content h3 { color: #111827; line-height: 1.35; scroll-margin-top: 88px; }
+.content h1 { margin: 0 0 28px; padding-bottom: 18px; border-bottom: 1px solid var(--line); font-size: 30px; }
+.content h2 { margin-top: 42px; font-size: 23px; }
+.content h3 { margin-top: 30px; font-size: 18px; }
+.content a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.content a:hover { text-decoration: underline; }
+.content p, .content li { overflow-wrap: anywhere; }
+.content code { padding: 2px 5px; border-radius: 4px; background: var(--code); color: #9f1239; font: 13px/1.5 Consolas, "Courier New", monospace; }
+.content pre { overflow-x: auto; padding: 15px 17px; border-radius: 8px; background: #17202a; }
+.content pre code { padding: 0; background: transparent; color: #e5e7eb; }
+.content table { width: 100%; border-collapse: collapse; margin: 18px 0; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; }
+.content th, .content td { padding: 9px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.content th { background: #f9fafb; font-weight: 750; }
+.content blockquote { margin: 18px 0; padding: 9px 16px; border-left: 4px solid var(--accent); background: var(--accent-soft); color: #374151; }
+footer { padding: 20px; border-top: 1px solid var(--line); color: var(--muted); text-align: center; font-size: 13px; }
+
+@media (max-width: 760px) {
+  .topbar { padding: 0 16px; }
+  .menu-button { display: inline-block; }
+  .layout { display: block; padding: 20px 14px 42px; }
+  .sidebar { display: none; position: fixed; z-index: 10; top: 58px; left: 0; right: 0; padding: 18px; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 5px 15px rgba(0,0,0,.08); }
+  .sidebar.open { display: block; }
+  .sidebar-note { display: none; }
+  .content { padding: 25px 20px 35px; border-radius: 9px; }
+  .content h1 { font-size: 26px; }
+  .content h2 { font-size: 21px; }
+}

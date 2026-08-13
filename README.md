@@ -7,6 +7,7 @@
 - **主命令**：`/tztask`（别名：`/tz`、`/task`）
 - **最新发布**：[GitHub Releases](https://github.com/hruitao8-ops/XTZ-Plugin/releases)
 - **完整文档**：[docs/README.md](docs/README.md)
+- **国内 Wiki**：已提供 Gitee Pages 静态站文件，部署步骤见 [docs/国内Wiki部署.md](docs/国内Wiki部署.md)
 
 ## 功能速览
 
